@@ -1,0 +1,8 @@
+body{font-family:-apple-system,"Segoe UI","Apple SD Gothic Neo",sans-serif;max-width:720px;margin:32px auto;padding:0 16px;line-height:1.7;color:#1f2937}
+h1{font-size:28px}h2{margin-top:32px;font-size:20px}h3{font-size:16px}
+nav a{margin-right:14px}a{color:#2563eb}code{font-size:13px;background:#f3f4f6;padding:1px 4px;border-radius:4px}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #e5e7eb;padding:6px 8px;text-align:left;vertical-align:top}
+.dim{color:#6b7280;font-size:14px}hr{border:none;border-top:1px solid #e5e7eb;margin:40px 0}
+/* 좁은 화면 — 범위 이름(긴 code)이 줄을 바꿔 "무엇에 쓰나" 칸이 눌리지 않게 */
+table{table-layout:fixed}td code{word-break:break-all;white-space:normal}
+th:nth-child(1),td:nth-child(1){width:20%}th:nth-child(2),td:nth-child(2){width:36%}
